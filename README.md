@@ -101,7 +101,7 @@ See [`examples/`](examples) for the circle-fitting example and a benchmark scrip
 | [EvoloPy](https://github.com/7ossam81/EvoloPy) | `run(["MDE"], ["F1"], ...)` | Submitted: [7ossam81/EvoloPy#85](https://github.com/7ossam81/EvoloPy/pull/85) |
 | [pyMetaheuristic](https://github.com/Valdecy/pyMetaheuristic) | `pymetaheuristic.optimize(algorithm="mde", ...)` | Submitted: [Valdecy/pyMetaheuristic#14](https://github.com/Valdecy/pyMetaheuristic/pull/14) |
 | [Nevergrad](https://github.com/facebookresearch/nevergrad) | `ng.optimizers.registry["MDE"](parametrization=..., budget=...)` | Submitted: [facebookresearch/nevergrad#1733](https://github.com/facebookresearch/nevergrad/pull/1733) |
-| [pymoo](https://github.com/the-dual-space/pymoo) | `from pymoo.algorithms.soo.nonconvex.mde import MDE` → `MDE(pop_size=90)` | Submitted: [the-dual-space/pymoo#824](https://github.com/the-dual-space/pymoo/pull/824) |
+| [pymoo](https://github.com/the-dual-space/pymoo) | `from pymoo.algorithms.soo.nonconvex.mde import MDE` → `MDE(pop_size=90)` | **Merged**: [the-dual-space/pymoo#824](https://github.com/the-dual-space/pymoo/pull/824) (in the next pymoo release) |
 | [PyPop7](https://github.com/Evolutionary-Intelligence/pypop) | `from pypop7.optimizers.de import MDE` | Submitted: [Evolutionary-Intelligence/pypop#480](https://github.com/Evolutionary-Intelligence/pypop/pull/480) |
 
 Until a pull request is merged, you can install that library from the `add-mde` branch of its fork
